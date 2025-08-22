@@ -1,0 +1,92 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@700&display=swap");
+:root {
+  --accent: hsl(75, 94%, 57%);
+  --gray-700: hsl(0, 0%, 20%);
+  --gray-800: hsl(0, 0%, 12%);
+  --gray-900: hsl(0, 0%, 8%);
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 62.5%;
+}
+body {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  background-color: var(--gray-900);
+  color: white;
+}
+main {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-inline: 2.4rem;
+}
+.card {
+  background-color: var(--gray-800);
+  width: fit-content;
+  padding-inline: 2.4rem;
+  padding-block: 2.4rem;
+  border-radius: 1.5rem;
+  img {
+    width: 9rem;
+    height: 9rem;
+    border-radius: 50%;
+    margin-inline: auto;
+    margin-block: 0 2.4rem;
+    display: block;
+  }
+  h1 {
+    text-align: center;
+    margin-block-end: 1.2rem;
+    font-weight: 500;
+    font-size: 2.6rem;
+  }
+  address {
+    text-align: center;
+    font-size: 1.4rem;
+    font-style: normal;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  q {
+    text-align: center;
+    font-weight: 300;
+    margin-block: 2.4rem;
+    font-size: 1.5rem;
+    display: inline-block;
+    color: whitesmoke;
+  }
+}
+
+ul {
+  list-style: none;
+  a {
+    display: inline-block;
+    width: 100%;
+    height: 2.8em;
+    line-height: 2.8em;
+    background-color: var(--gray-700);
+    border-radius: 1rem;
+    text-align: center;
+    font-size: 1.6rem;
+    margin-block-end: 1.6rem;
+  }
+  li:last-of-type {
+    a {
+      margin-block-end: 0;
+    }
+  }
+  a:active {
+    background-color: var(--accent);
+    color: black;
+    font-weight: bold;
+  }
+}
+
+/* - Mobile: 375px
+- Desktop: 1440px */
